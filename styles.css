@@ -150,3 +150,11 @@ footer a{display:inline-block;padding:6px 0;margin:-6px 0}
 .side-card .side-link{margin-top:14px}
 .side-card .status-tag{color:#52712d}
 @media(max-width:700px){nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:2px 18px}}
+
+/* Align video cards: each card shares the grid's six row tracks (meta, title, text, video, tags, footer) */
+.side-card .side-icon{position:absolute;top:24px;right:24px;line-height:1}
+.side-card .side-meta{margin:0 30px 0 0}
+.side-card:not(.side-card-wide){display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0;align-content:start}
+.side-card:not(.side-card-wide)>.side-video{align-self:start}
+.side-card:not(.side-card-wide)>.chips{align-self:start}
+.side-card:not(.side-card-wide)>.side-private{margin:0;align-self:end}

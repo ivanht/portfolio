@@ -109,3 +109,10 @@ footer{border-top:1px solid var(--line);padding:22px max(6vw,24px);display:flex;
 .status-tag{background:#e1edcb;color:#52712d}
 .side-icon{color:#6a9e16}
 .side-card a{border-bottom-color:#8fba4d}.side-card a:hover{border-bottom-color:var(--ink)}
+
+/* Header mark next to the wordmark */
+.wordmark{display:inline-flex;align-items:center;gap:10px}.wordmark .wordmark-text{color:inherit}
+.wordmark-mark{display:block;width:28px;height:28px;border-radius:7px}
+
+/* AI cloud hero: let the illustration fill its column (inline SVGs otherwise default to 300px) */
+.about-visual{width:100%}

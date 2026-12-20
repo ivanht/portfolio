@@ -116,3 +116,37 @@ footer{border-top:1px solid var(--line);padding:22px max(6vw,24px);display:flex;
 
 /* AI cloud hero: let the illustration fill its column (inline SVGs otherwise default to 300px) */
 .about-visual{width:100%}
+
+/* Design review handoff: accessibility, side-project status, inline videos */
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* AA contrast: darker text, same backgrounds */
+.eyebrow{color:#626d5b}
+.number{color:#6d776f}
+.tag{color:#626f65}
+.language-kicker{color:#697962}.language-fluent .language-kicker{color:#697962}
+.language-native .language-kicker{color:#89938d}
+/* Decorative glyphs drawn by CSS so they are not read or contrast-checked as text */
+.language-code::before{content:attr(data-code)}
+.side-icon::before{content:"↗"}
+/* Comfortable tap targets (WCAG 2.5.8) */
+nav a{display:inline-block;padding:3px 0}
+footer a{display:inline-block;padding:6px 0;margin:-6px 0}
+/* Side-project cards: meta row, status label, inline video, private-repo note */
+.side-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-24px 26px 0 0}
+.side-meta .status-tag{margin:0}
+.status-chip{font:400 10px var(--mono);letter-spacing:.04em;color:#536159;background:#fff;border:1px solid #dfe5da;padding:4px 8px;border-radius:2px}
+.side-card h3{margin:20px 0 14px}
+.side-video{width:100%;margin:0 0 16px}
+.side-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#202b24;border-radius:3px}
+.side-video figcaption{margin-top:8px;font-size:12px;line-height:1.5;color:var(--muted)}
+.side-video figcaption strong{display:block;color:var(--ink);font:500 11px var(--mono);letter-spacing:.02em}
+.side-card>p{margin:0 0 16px}
+.side-card-wide{grid-column:1/-1;min-height:0}
+.side-card .side-link{display:inline-block;padding:4px 0}
+.side-card .side-private{margin:auto 0 0;padding-top:16px;font:400 11px var(--mono);color:#536159}
+.side-card .chips+.side-link{margin-top:auto}
+.side-card .chips{margin-bottom:0}
+@media(min-width:1100px){.side-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.side-card .side-link{margin-top:14px}
+.side-card .status-tag{color:#52712d}
+@media(max-width:700px){nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:2px 18px}}

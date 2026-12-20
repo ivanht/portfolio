@@ -3,20 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Selected cloud, platform engineering, reliability, and software projects.">
+  <title>Ivan | Cloud Solution Architect and Lead DevOps Engineer</title>
+  <meta name="description" content="Portfolio of Ivan, Cloud Solution Architect and Lead DevOps Engineer: multi-region cloud platforms, Kubernetes, ECS, and automation, plus side projects.">
   <meta name="theme-color" content="#f5f6f1">
-  <title>Selected Projects</title>
+  <link rel="canonical" href="https://ivanht.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ivan | Cloud Solution Architect and Lead DevOps Engineer">
+  <meta property="og:description" content="Multi-region cloud platforms, Kubernetes, and ECS, plus side projects.">
+  <meta property="og:url" content="https://ivanht.github.io/portfolio/">
+  <meta property="og:image" content="https://ivanht.github.io/portfolio/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI and cloud platform illustration with Ivan's name and role">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ivan","jobTitle":"Cloud Solution Architect and Lead DevOps Engineer","url":"https://ivanht.github.io/portfolio/","email":"mailto:ivanhitos@gmail.com"}</script>
   <link rel="icon" type="image/svg+xml" href="assets/icons/mark-light.svg">
   <link rel="icon" type="image/svg+xml" href="assets/icons/mark-dark.svg" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=hero-marks-20261220">
+  <link rel="stylesheet" href="styles.css?v=design-review-20261220">
 </head>
 <body>
   <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Selected projects home"><img class="wordmark-mark" src="assets/icons/mark-dark.svg" width="28" height="28" alt=""><span class="wordmark-text">PROJECTS<span> / ENGINEERING</span></span></a>
+    <a class="wordmark" href="#top" aria-label="Projects / Engineering, back to top"><img class="wordmark-mark" src="assets/icons/mark-dark.svg" width="28" height="28" alt=""><span class="wordmark-text">PROJECTS<span> / ENGINEERING</span></span></a>
     <nav aria-label="Main navigation">
       <a href="#about-me">About me</a>
-      <a href="#platforms">Projects</a>
+      <a href="#platforms">Infrastructure</a>
       <a href="#side-projects">Side projects</a>
       <a href="#education">Education</a>
       <a href="#courses">Courses</a>
@@ -25,6 +36,7 @@
   </header>
 
   <main id="top">
+    <h1 class="visually-hidden">Ivan, Cloud Solution Architect and Lead DevOps Engineer</h1>
     <section class="project-section about-section" id="about-me" aria-labelledby="about-title">
       <div class="section-heading">
         <p class="eyebrow">01 / ABOUT</p>
@@ -91,42 +103,42 @@
         <article class="project-card project-featured">
           <div class="card-top"><span class="number">01</span><span class="tag">CLOUD MIGRATION</span></div>
           <h3>EC2 to Kubernetes platform migration</h3>
-          <p>Led the architecture and migration of a globally distributed platform from EC2 workloads to Amazon EKS across multiple AWS regions. Scope included containerization, orchestration, and migration of messaging, caching, CDN, object storage, and relational database components while maintaining SLA commitments.</p>
+          <p>Led the architecture and migration of a globally distributed platform from EC2 workloads to Amazon EKS across multiple AWS regions. Scope included containerization, orchestration, and migration of messaging, caching, CDN, object storage, and relational database components while maintaining SLA commitments. Moved from one deployment a week to continuous deployment, up to 40 a day, with no deployment-related outages and lower cost.</p>
           <ul class="chips" aria-label="Technologies"><li>AWS EKS</li><li>Terraform</li><li>Terragrunt</li><li>Ansible</li><li>OpenSearch</li><li>New Relic</li></ul>
         </article>
 
         <article class="project-card">
           <div class="card-top"><span class="number">02</span><span class="tag">AUTOSCALING MIGRATION</span></div>
           <h3>Peak-ready ECS and database autoscaling</h3>
-          <p>Replaced standalone EC2 instances that were overprovisioned year-round yet still undersized for peak periods with an autoscaling Amazon ECS platform and a database that scaled with demand. The new platform cut costs by 70%, maintained SLA commitments, and kept message delivery within a few seconds during peaks. The pending-ticket backlog fell from thousands to a handful, with no more than three tickets older than one month, while maintaining strong security standards.</p>
+          <p>Replaced standalone EC2 instances that were overprovisioned year-round yet still undersized for peak periods with an autoscaling Amazon ECS platform and a database that scaled with demand. The new platform cut costs by 70%, maintained SLA commitments, and kept message delivery within a few seconds during peaks. The pending-ticket backlog fell from thousands to a handful, with no more than three tickets older than one month, while maintaining strong security standards. Reads now go to autoscaled readers instead of the writer, cutting RDS cost to a quarter.</p>
           <ul class="chips" aria-label="Technologies"><li>Amazon EC2</li><li>Amazon ECS</li><li>Autoscaling</li><li>Database scaling</li><li>Messaging</li><li>Security</li></ul>
         </article>
 
         <article class="project-card">
           <div class="card-top"><span class="number">03</span><span class="tag">MULTI-REGION</span></div>
           <h3>High-throughput cloud platform</h3>
-          <p>Migrated a locally hosted three-tier solution to an active-active Amazon ECS platform spanning five AWS regions. Dockerized workloads, established CI/CD pipelines, and implemented monitoring and alerting. The platform served millions of clients and billions of HTTP requests per week across Europe, the Americas, Asia-Pacific, and Africa, while substantially reducing incidents and making on-call callouts very rare.</p>
+          <p>Migrated a locally hosted three-tier solution to an active-active Amazon ECS platform spanning five AWS regions. Dockerized workloads, established CI/CD pipelines, and implemented monitoring and alerting. The platform served millions of clients and billions of HTTP requests per week across Europe, the Americas, Asia-Pacific, and Africa, while substantially reducing incidents and making on-call callouts very rare. It serves users worldwide with low latency and gives the platform active/active disaster recovery.</p>
           <ul class="chips" aria-label="Technologies"><li>AWS ECS</li><li>CloudFormation</li><li>Ansible</li><li>Jenkins</li><li>GitHub</li></ul>
         </article>
 
         <article class="project-card">
           <div class="card-top"><span class="number">04</span><span class="tag">CONTAINER PLATFORMS</span></div>
           <h3>Kubernetes and OpenShift platforms</h3>
-          <p>Designed and deployed container platforms for SaaS and custom workloads across public cloud and on-premises environments. Migrated workloads from an older EKS version to the latest OpenShift release on ROSA, preparing the platform for simpler future major-version upgrades. Standardized provisioning and delivery with infrastructure as code, configuration management, and CI/CD workflows.</p>
+          <p>Designed and deployed container platforms for SaaS and custom workloads across public cloud and on-premises environments. Migrated workloads from an older EKS version to the latest OpenShift release on ROSA, preparing the platform for simpler future major-version upgrades. Standardized provisioning and delivery with infrastructure as code, configuration management, and CI/CD workflows. Three clusters now standardize how teams deploy and keep the platform compliant.</p>
           <ul class="chips" aria-label="Technologies"><li>EKS</li><li>OpenShift</li><li>Terraform</li><li>Helm</li><li>Argo CD</li><li>GitHub Actions</li></ul>
         </article>
 
         <article class="project-card">
           <div class="card-top"><span class="number">05</span><span class="tag">OBSERVABILITY</span></div>
           <h3>Multi-region observability</h3>
-          <p>Built observability across multi-region cloud environments, combining application performance monitoring, metrics, logs, traces, and CDN telemetry to support platform operations and troubleshooting.</p>
+          <p>Built observability across multi-region cloud environments, combining application performance monitoring, metrics, logs, traces, and CDN telemetry to support platform operations and troubleshooting. It gives one view across all regions and services.</p>
           <ul class="chips" aria-label="Technologies"><li>New Relic</li><li>Prometheus</li><li>Grafana</li><li>Elastic Stack</li><li>OpenSearch</li><li>CloudWatch</li></ul>
         </article>
 
         <article class="project-card">
           <div class="card-top"><span class="number">06</span><span class="tag">AUTOMATION</span></div>
           <h3>Distributed infrastructure automation</h3>
-          <p>Automated VMware cluster deployment workflows across more than 200 remote locations. Additional infrastructure work included multi-tier data centers.</p>
+          <p>Automated VMware cluster deployment workflows across more than 200 remote locations. Additional infrastructure work included multi-tier data centers. A single VMware cluster now covers all services across a multi-rack design, lowering cost.</p>
           <ul class="chips" aria-label="Technologies"><li>VMware</li><li>Linux</li><li>Automation</li></ul>
         </article>
       </div>
@@ -148,10 +160,10 @@
           </div>
       </aside>
       <div class="side-grid">
-        <article class="side-card"><span class="side-icon" aria-hidden="true">↗</span><span class="tag status-tag">PRIVATE PERSONAL PROJECT · IN PROGRESS</span><h3>Early Signal</h3><p>A machine learning project focused on detecting incorrect system and service behavior early.</p><ul class="chips" aria-label="Project focus"><li>Machine Learning</li><li>Systems</li></ul><a href="https://github.com/ivanht/earlysignal" target="_blank" rel="noopener noreferrer">View public repository <span aria-hidden="true">↗</span></a></article>
-        <article class="side-card"><span class="side-icon" aria-hidden="true">↗</span><span class="tag status-tag">PRIVATE PERSONAL PROJECT · IN PROGRESS</span><h3>AI Walkers</h3><p>A local, game-like visualizer that represents Claude Code sessions as agents moving through a workspace as they read, edit, think, or wait.</p><ul class="chips" aria-label="Project focus"><li>Local tooling</li><li>Visualization</li></ul><div class="side-links"><a href="assets/videos/ai-walkers-presentation.mp4" type="video/mp4" target="_blank" rel="noopener">Watch video <span aria-hidden="true">▶</span></a><a href="https://github.com/ivanht/ai-walkers" target="_blank" rel="noopener noreferrer">Repository (private) <span aria-hidden="true">↗</span></a></div></article>
-        <article class="side-card"><span class="side-icon" aria-hidden="true">↗</span><span class="tag status-tag">PRIVATE PERSONAL PROJECT</span><h3>Bisagra</h3><p>A maintenance tracking web app for door records, service history, access roles, and upcoming inspection dates.</p><ul class="chips" aria-label="Technologies"><li>Django</li><li>MySQL</li><li>HTMX</li><li>Docker</li><li>Terraform</li></ul><div class="side-links"><a href="assets/videos/bisagra-demo.mp4" type="video/mp4" target="_blank" rel="noopener">Watch video <span aria-hidden="true">▶</span></a><a href="https://github.com/ivanht/bisagra" target="_blank" rel="noopener noreferrer">Repository (private) <span aria-hidden="true">↗</span></a></div></article>
-        <article class="side-card"><span class="side-icon" aria-hidden="true">↗</span><span class="tag status-tag">PRIVATE PERSONAL PROJECT · IN PROGRESS</span><h3>LabFlow</h3><p>A multi-tenant web app for water, soil, and sludge testing labs, designed around ISO/IEC 17025. It manages contracts, samples, analyses, and results with a full audit trail, so daily work produces the evidence accreditation requires.</p><ul class="chips" aria-label="Technologies"><li>Django</li><li>PostgreSQL</li><li>HTMX</li><li>Docker</li><li>AWS</li></ul><div class="side-links"><a href="assets/videos/labflow-promo.mp4" type="video/mp4" target="_blank" rel="noopener">Watch video <span aria-hidden="true">▶</span></a><a href="https://github.com/ivanht/labflow" target="_blank" rel="noopener noreferrer">Repository (private) <span aria-hidden="true">↗</span></a></div></article>
+        <article class="side-card side-card-wide"><span class="side-icon" aria-hidden="true"></span><div class="side-meta"><span class="tag status-tag">PERSONAL PROJECT</span><span class="status-chip">In progress</span></div><h3>Early Signal</h3><p>A machine learning project that uses anomaly detection to spot incorrect system and service behavior early.</p><ul class="chips" aria-label="Project focus"><li>Machine Learning</li><li>Systems</li></ul><a class="side-link" href="https://github.com/ivanht/earlysignal" target="_blank" rel="noopener noreferrer" aria-label="View public repository for Early Signal">View public repository <span aria-hidden="true">↗</span></a></article>
+        <article class="side-card"><span class="side-icon" aria-hidden="true"></span><div class="side-meta"><span class="tag status-tag">PERSONAL PROJECT</span></div><h3>AI Walkers</h3><p>A playful local visualizer that turns Claude Code sessions into agents in a pixel office, so you can see at a glance what each agent is doing and what it needs from you.</p><figure class="side-video"><video controls preload="metadata" playsinline width="1280" height="720" poster="assets/videos/posters/ai-walkers.jpg" aria-label="AI Walkers demo"><source src="assets/videos/ai-walkers-presentation.mp4" type="video/mp4"></video><figcaption><strong>AI Walkers demo (about 1 min)</strong> A subtitled tour: each agent gets its own desk, walks to reception when it needs you, and shows thinking time and errors as it works.</figcaption></figure><ul class="chips" aria-label="Project focus"><li>Local tooling</li><li>Visualization</li></ul><p class="side-private">Private repository, walkthrough on request</p></article>
+        <article class="side-card"><span class="side-icon" aria-hidden="true"></span><div class="side-meta"><span class="tag status-tag">PERSONAL PROJECT</span><span class="status-chip">Prototype</span></div><h3>Bisagra</h3><p>A Django maintenance tracker for companies that maintain automated doors and for building community managers: door records, service history, access roles, and upcoming inspection dates.</p><figure class="side-video"><video controls preload="metadata" playsinline width="1280" height="720" poster="assets/videos/posters/bisagra.jpg" aria-label="Bisagra demo"><source src="assets/videos/bisagra-demo.mp4" type="video/mp4"></video><figcaption><strong>Bisagra demo (about 2 min)</strong> A Spanish-language promo: overdue inspections sorted by urgency, each door’s full history on a phone, and the next inspection date calculated automatically.</figcaption></figure><ul class="chips" aria-label="Technologies"><li>Django</li><li>MySQL</li><li>HTMX</li><li>Docker</li><li>Terraform</li></ul><p class="side-private">Private repository, walkthrough on request</p></article>
+        <article class="side-card"><span class="side-icon" aria-hidden="true"></span><div class="side-meta"><span class="tag status-tag">PERSONAL PROJECT</span><span class="status-chip">In progress</span></div><h3>LabFlow</h3><p>A multi-tenant tool for water, soil, and sludge testing labs that controls every lab activity, from contracts and samples to analyses and results, built around ISO/IEC 17025 with a full audit trail.</p><figure class="side-video"><video controls preload="metadata" playsinline width="1280" height="720" poster="assets/videos/posters/labflow.jpg" aria-label="LabFlow demo"><source src="assets/videos/labflow-promo.mp4" type="video/mp4"></video><figcaption><strong>LabFlow demo (about 2 min)</strong> A Spanish-language promo: a technician’s daily task list, recording samples on a tablet, equipment calibration, low-stock alerts, and audit-ready records.</figcaption></figure><ul class="chips" aria-label="Technologies"><li>Django</li><li>PostgreSQL</li><li>HTMX</li><li>Docker</li><li>AWS</li></ul><p class="side-private">Private repository, walkthrough on request</p></article>
       </div>
     </section>
     <section class="project-section education-section" id="education" aria-labelledby="education-title">
@@ -197,7 +209,7 @@
         <article class="course-category">
           <h3>Infrastructure, networking &amp; operations</h3>
           <ul class="chips course-list" aria-label="Infrastructure, networking, and operations courses">
-            <li>Terraform</li><li>Ansible</li><li>Jenkins</li><li>RH Satellite</li><li>Certified SonicWall Systems Administrator (CSSA)</li><li>CCNA Prep (Cisco Certified Network Associate)</li><li>Information Technology Infrastructure Library (ITIL) v3</li>
+            <li>Terraform</li><li>Ansible</li><li>Jenkins</li><li>RH Satellite</li><li>CCNA Prep (Cisco Certified Network Associate)</li>
           </ul>
         </article>
         <article class="course-category">
@@ -219,19 +231,19 @@
         <article class="skill-group"><h3>Cloud &amp; infrastructure</h3><ul class="chips"><li>Cloud Architecture</li><li>Linux Engineering Support</li><li>AWS EC2</li><li>CloudFormation</li><li>S3</li><li>Lambda</li><li>ECS</li><li>EKS</li><li>RDS</li><li>VPC</li></ul></article>
         <article class="skill-group"><h3>Containers &amp; CI/CD</h3><ul class="chips"><li>Kubernetes</li><li>OpenShift</li><li>Helm</li><li>Docker</li><li>Jenkins</li><li>CircleCI</li><li>Argo CD</li><li>GitHub</li><li>GitLab</li></ul></article>
         <article class="skill-group"><h3>Observability &amp; databases</h3><ul class="chips"><li>Elastic</li><li>Prometheus</li><li>Grafana</li><li>MySQL</li><li>PostgreSQL</li><li>Redis</li></ul></article>
-        <article class="skill-group"><h3>AI tools &amp; programming</h3><ul class="chips"><li>Cursor</li><li>Claude</li><li>C</li><li>Python</li><li>PHP</li><li>Java</li><li>Bash</li></ul></article>
+        <article class="skill-group"><h3>AI tools &amp; programming</h3><ul class="chips"><li>Cursor</li><li>Claude</li><li>C Programming</li><li>Python</li><li>PHP</li><li>Java</li><li>Bash</li></ul></article>
       </div>
       <div class="skills-languages">
         <div class="skills-languages-heading"><p class="eyebrow">LANGUAGES</p><h3>Spoken languages</h3></div>
         <div class="language-grid">
-          <article class="language-item language-native"><div><p class="language-kicker">NATIVE</p><h4>Spanish</h4><span class="language-level">Native</span></div><span class="language-code" aria-hidden="true">ES</span></article>
-          <article class="language-item language-fluent"><div><p class="language-kicker">CEFR LEVEL</p><h4>English</h4><span class="language-level">Fluent · C2</span></div><span class="language-code" aria-hidden="true">EN</span></article>
+          <article class="language-item language-native"><div><p class="language-kicker">NATIVE</p><h4>Spanish</h4><span class="language-level">Native</span></div><span class="language-code" data-code="ES" aria-hidden="true"></span></article>
+          <article class="language-item language-fluent"><div><p class="language-kicker">CEFR LEVEL</p><h4>English</h4><span class="language-level">Fluent · C2</span></div><span class="language-code" data-code="EN" aria-hidden="true"></span></article>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer><span>Ivan's portfolio</span><a href="#top">Back to top ↑</a></footer>
+  <footer><span>Ivan's portfolio</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>

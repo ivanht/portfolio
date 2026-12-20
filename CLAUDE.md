@@ -24,4 +24,7 @@ The site's purpose is to showcase **professional projects** (section `#platforms
 - **No third-party data:** never name or identify other people, employers, clients, customers, partners, or their products, nor include their personal or company data. Describe professional work by role, technology, scope, and outcome instead (e.g. "a globally distributed platform", not the company or product name).
 - Scope/scale/impact claims come from the owner's CV or input — don't invent or embellish metrics.
 - Side project descriptions are summarized from each repo's README. Keep repo visibility labels accurate (private vs. public) and in-progress status as stated by the owner.
-- Side project demo videos live in `assets/videos/` and are linked from the card's `.side-links` row (GitHub rejects files over 100 MB).
+- Side project demo videos live in `assets/videos/` (GitHub rejects files over 100 MB) and play inline in a `<figure class="side-video">`: `controls preload="metadata" playsinline`, never autoplay, a poster JPEG from `assets/videos/posters/`, an `aria-label`, and a caption with the real duration plus one sentence on what the video shows.
+- Private repositories get the plain-text note "Private repository, walkthrough on request", never a link (visitors get a 404).
+- Keep text at WCAG AA contrast (4.5:1) by darkening text, not changing backgrounds. Decorative glyphs that must not be read or contrast-checked (`.side-icon`, `.language-code`) are drawn with CSS `::before`.
+- The page has one visually hidden `<h1>`; sections use `<h2>`, cards `<h3>`. Social metadata and `assets/og-image.png` (1200x630) live in `<head>`; regenerate the image if the illustration or role changes.

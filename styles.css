@@ -96,3 +96,8 @@ footer{border-top:1px solid var(--line);padding:22px max(6vw,24px);display:flex;
 
 /* Group courses into readable topic cards */
 .courses-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.course-category{min-width:0;padding:22px;background:#fff;border:1px solid #dfe5da;border-top:3px solid var(--green);border-radius:4px}.course-category h3{font-size:18px;margin:0 0 16px;font-weight:600}.course-category .course-list{margin:0;gap:8px}.course-category .course-list li{font:500 13px var(--body);letter-spacing:0;padding:8px 10px;background:#f1f4ee;border:1px solid #e5eadd;border-radius:3px}@media(max-width:900px){.courses-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.courses-grid{grid-template-columns:1fr}.course-category{padding:18px}.course-category h3{font-size:17px}.course-category .course-list li{font-size:13px;padding:8px 10px}}
+
+/* Side projects: four cards in two columns, video + repository links */
+.side-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.side-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px}.side-links a{margin-top:0}
+@media(max-width:700px){.side-grid{grid-template-columns:1fr}}

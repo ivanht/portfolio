@@ -1,6 +1,6 @@
 # Projects portfolio
 
-A static, projects-only portfolio prepared for GitHub Pages. It contains anonymized professional project summaries, three independent projects, and sections for education, certifications, courses, skills, and languages. It omits personal contact details, employers, clients, and profile links.
+A static, projects-only portfolio prepared for GitHub Pages. It contains anonymized professional project summaries, four independent projects, and sections for education, certifications, courses, skills, and languages. It never names or identifies third parties (employers, clients, partners, or their people).
 
 ## Publish with GitHub Pages
 
@@ -9,7 +9,7 @@ A static, projects-only portfolio prepared for GitHub Pages. It contains anonymi
 3. In the repository, open **Settings → Pages** and select **Deploy from a branch**, then choose the `main` branch and `/ (root)`.
 4. Save and wait for GitHub Pages to publish the site.
 
-The site has no build step or dependencies. It loads web fonts from Google Fonts; system sans-serif fonts remain as a fallback. The AI Walkers and Garage Doors repositories are private, and the page labels them accordingly.
+The site has no build step or dependencies. It loads web fonts from Google Fonts; system sans-serif fonts remain as a fallback. The AI Walkers, Bisagra, and LabFlow repositories are private, and the page labels them accordingly.
 
 ## Content notes
 

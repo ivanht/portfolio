@@ -101,3 +101,11 @@ footer{border-top:1px solid var(--line);padding:22px max(6vw,24px);display:flex;
 .side-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .side-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px}.side-links a{margin-top:0}
 @media(max-width:700px){.side-grid{grid-template-columns:1fr}}
+
+/* Softer side-project cards: pale sage surface, bright green kept as an accent */
+.side-card{background:#eef3e6;border:1px solid #d9e3ce;border-top:3px solid var(--green);border-radius:4px}
+.side-card p{color:var(--muted)}
+.side-card .chips li{background:#fff;color:#536159;border:1px solid #dfe5da}
+.status-tag{background:#e1edcb;color:#52712d}
+.side-icon{color:#6a9e16}
+.side-card a{border-bottom-color:#8fba4d}.side-card a:hover{border-bottom-color:var(--ink)}
